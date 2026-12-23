@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: If you use this model, please cite the paper.
+title: PainFormer
+type: software
+license: MIT
+authors:
+  - family-names: Gkikas
+    given-names: Stefanos
+    orcid: https://orcid.org/0000-0002-4123-1302
+  - family-names: Rojas
+    given-names: Raul Fernandez
+    orcid: https://orcid.org/0000-0002-8393-4241
+  - family-names: Tsiknakis
+    given-names: Manolis
+    orcid: https://orcid.org/0000-0001-8454-1450
+preferred-citation:
+  type: article
+  title: "PainFormer: A Vision Foundation Model for Automatic Pain Assessment"
+  authors:
+    - family-names: Gkikas
+      given-names: Stefanos
+      orcid: https://orcid.org/0000-0002-4123-1302
+    - family-names: Rojas
+      given-names: Raul Fernandez
+      orcid: https://orcid.org/0000-0002-8393-4241
+    - family-names: Tsiknakis
+      given-names: Manolis
+      orcid: https://orcid.org/0000-0001-8454-1450
+  journal: IEEE Transactions on Affective Computing
+  year: 2025
+  volume: 16
+  issue: 4
+  start: 3369
+  end: 3386
+  doi: 10.1109/TAFFC.2025.3605475

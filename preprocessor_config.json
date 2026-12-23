@@ -1,0 +1,22 @@
+{
+  "image_processor_type": "ViTImageProcessor",
+  "do_resize": true,
+  "size": {
+    "height": 224,
+    "width": 224
+  },
+  "resample": 2,
+  "do_rescale": true,
+  "rescale_factor": 0.00392156862745098,
+  "do_normalize": true,
+  "image_mean": [
+    0.6068,
+    0.4517,
+    0.38
+  ],
+  "image_std": [
+    0.2492,
+    0.2173,
+    0.2082
+  ]
+}

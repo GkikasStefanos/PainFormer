@@ -1,0 +1,10 @@
+{
+  "architectures": [
+    "PainFormer"
+  ],
+  "auto_map": {
+    "AutoConfig": "painformer.PainFormerConfig",
+    "AutoModel": "painformer.PainFormer"
+  },
+  "model_type": "painformer"
+}
